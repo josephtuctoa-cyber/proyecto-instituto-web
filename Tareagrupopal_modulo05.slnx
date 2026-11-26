@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Tareagrupopal_modulo05/Tareagrupopal_modulo05_Presentacion.csproj" Id="e8be1570-1798-4706-9709-0d8d4dbb13ec" DefaultStartup="true" />
+  <Project Path="Acceso_Datos/Acceso_Datos.csproj" Id="2bc4b7f0-d497-45d2-98df-9cf9836f746c" />
+  <Project Path="Entidades/Entidades.csproj" Id="c9e4e50d-af8a-4dc1-bb2f-97bbe28d7a92" />
+  <Project Path="Logica_Negocio/Logica_Negocio.csproj" Id="f84b0f4a-af80-4715-a5ca-54f747eb961c" />
+</Solution>

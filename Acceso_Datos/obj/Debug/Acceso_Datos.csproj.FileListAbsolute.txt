@@ -1,0 +1,9 @@
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Acceso_Datos\bin\Debug\Acceso_Datos.dll
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Acceso_Datos\bin\Debug\Acceso_Datos.pdb
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Acceso_Datos\bin\Debug\Entidades.dll
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Acceso_Datos\bin\Debug\Entidades.pdb
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Acceso_Datos\obj\Debug\Acceso_Datos.csproj.AssemblyReference.cache
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Acceso_Datos\obj\Debug\Acceso_Datos.csproj.CoreCompileInputs.cache
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Acceso_Datos\obj\Debug\Acceso_D.26E78F9E.Up2Date
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Acceso_Datos\obj\Debug\Acceso_Datos.dll
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Acceso_Datos\obj\Debug\Acceso_Datos.pdb

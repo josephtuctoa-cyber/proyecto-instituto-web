@@ -1,0 +1,11 @@
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Logica_Negocio\bin\Debug\Logica_Negocio.dll
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Logica_Negocio\bin\Debug\Logica_Negocio.pdb
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Logica_Negocio\bin\Debug\Acceso_Datos.dll
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Logica_Negocio\bin\Debug\Entidades.dll
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Logica_Negocio\bin\Debug\Acceso_Datos.pdb
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Logica_Negocio\bin\Debug\Entidades.pdb
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Logica_Negocio\obj\Debug\Logica_Negocio.csproj.AssemblyReference.cache
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Logica_Negocio\obj\Debug\Logica_Negocio.csproj.CoreCompileInputs.cache
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Logica_Negocio\obj\Debug\Logica_N.1FC57DE2.Up2Date
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Logica_Negocio\obj\Debug\Logica_Negocio.dll
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Logica_Negocio\obj\Debug\Logica_Negocio.pdb

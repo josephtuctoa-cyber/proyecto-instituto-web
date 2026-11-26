@@ -1,0 +1,6 @@
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Entidades\bin\Debug\Entidades.dll
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Entidades\bin\Debug\Entidades.pdb
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Entidades\obj\Debug\Entidades.csproj.AssemblyReference.cache
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Entidades\obj\Debug\Entidades.csproj.CoreCompileInputs.cache
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Entidades\obj\Debug\Entidades.dll
+C:\Users\Arias\Downloads\Tareagrupopal_modulo05_Mejorado\Tareagrupopal_modulo05\Entidades\obj\Debug\Entidades.pdb
